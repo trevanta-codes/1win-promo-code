@@ -1,36 +1,34 @@
-# 1win promo code: TREVANTA (as of November 2026)
+# TREVANTA: the 1win promo code for a 500% welcome bonus
 
-**The 1win promo code to enter is TREVANTA.** Type it into the promo code field on the 1win registration form before you press the register button.
+Typing **TREVANTA** into the 1win promo code field gets you a welcome bonus of up to 500%, spread over your first four deposits.
 
-![1win registration form with the promo code field](signup-field.png)
+| Code | Offer | Where to enter | Updated |
+|---|---|---|---|
+| TREVANTA | Up to 500% across 4 deposits (100/120/130/150) | Promo code field, registration form | December 2026 |
 
-## Where is the promo code field on 1win?
+## Do this
 
-It's part of the registration form. On some versions it's tucked behind a small "Add promo code" toggle, so open that first if you don't see the box.
+1. Open the 1win registration page.
+2. Select country and currency.
+3. Reveal the promo code line if it is folded away.
+4. Enter `TREVANTA`.
+5. Register, then make your first deposit.
 
-## How to register with TREVANTA
+## How the 500% adds up
 
-1. Open the 1win registration form.
-2. Pick your country, currency and sign-up method.
-3. Open the promo code line if it's collapsed.
-4. Type `TREVANTA` in capitals.
-5. Complete registration.
+100% + 120% + 130% + 150% = 500%. Each percentage applies to one deposit, in order, so the headline figure builds up over four deposits instead of arriving at once.
 
-## What does the code do?
+## Good to know
 
-1win sets the terms for any promotion tied to a code, and they vary by region. We don't list amounts; check what 1win shows during registration.
+- Bonus cards inside 1win show the minimum deposit and the wagering for each step.
+- The offer panel beside the form reflects your country.
+- Enter the code before you submit registration.
 
-## Things that go wrong
+## Questions
 
-- Leaving the collapsed promo line closed.
-- Misspelling it as TREVENTA.
-- Registering first and trying to add the code later.
+**Promo code or bonus code?** Same field. 1win calls it Promo code.
 
-## FAQ
-
-**Is TREVANTA a bonus code or a referral code?** It's entered as a promo code, though people search for it under all of those names.
-
-**Is 1win available everywhere?** No. Check that it operates legally where you live before signing up.
+**Do I need to enter it again on deposits?** No, it is used once, at sign-up.
 
 ---
-*18+ only. Gamble responsibly. Disclosure: TREVANTA is our code and we may be rewarded when it is used.*
+*18+ only. Bet responsibly and only where it is legal. Disclosure: TREVANTA is our promo code and we may be rewarded when it is used.*
